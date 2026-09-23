@@ -1,3 +1,6 @@
+THIS IS OLD and insecure DON'T USE IT, not that you were going to anyway
+
+
 I want to store data in the notes app that i don't want ppl to see if they had my device. 
 I need a way to encryp it and decrypt it on any device.
 So i made this
